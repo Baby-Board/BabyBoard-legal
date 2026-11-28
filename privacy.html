@@ -65,38 +65,56 @@
 <div class="wrap">
   <header>
     <h1>Politique de confidentialité — Baby Board</h1>
-    <p class="updated">Dernière mise à jour : 10 octobre 2026</p>
+    <p class="updated">Dernière mise à jour : 28 novembre 2026</p>
   </header>
 
-  <p class="lede">Baby Board permet aux parents de consigner et partager les informations quotidiennes de leur bébé.</p>
+  <p class="lede">Baby Board permet aux parents de consigner et partager les informations quotidiennes de leur bébé, avec les proches et la nounou qu'ils invitent. L'application existe pour Android et en version web (pour iPhone notamment).</p>
 
   <h2>Données traitées</h2>
   <ul>
-    <li>adresse e-mail et nom d'affichage des parents ;</li>
-    <li>prénom, date de naissance, sexe, taille, poids et photo facultative du bébé ;</li>
-    <li>événements de suivi : alimentation, couches, sommeil, soins, médicaments, exercices, rendez-vous et notes ;</li>
+    <li>adresse e-mail et nom d'affichage de chaque utilisateur (parent, proche en lecture seule ou nounou) ; si vous vous connectez avec Google, l'adresse e-mail et le nom transmis par Google ;</li>
+    <li>prénom, date et heure de naissance, sexe, taille, poids et photo facultative du bébé ;</li>
+    <li>événements de suivi : alimentation, couches, sommeil, soins, médicaments, température, exercices, rendez-vous et notes, avec l'auteur de chaque saisie ;</li>
     <li>objectifs, préférences de notifications et accès rapides ;</li>
     <li>documents de santé ajoutés volontairement (carnet médical, vaccins, allergies, médecins) ;</li>
-    <li>rapports de plantage et de diagnostic technique (Firebase Crashlytics) ;</li>
-    <li>un jeton d'envoi de notifications par appareil (Firebase Cloud Messaging), avec la langue de l'application et le réglage « Notifications de partage » de cet appareil ;</li>
+    <li>l'état de l'abonnement de la famille (essai, abonnement en cours, échéance) et, pour un abonnement souscrit sur Google Play, le jeton d'achat que nous faisons vérifier par Google ;</li>
+    <li>rapports de plantage et de diagnostic technique de l'application Android (Firebase Crashlytics) ;</li>
+    <li>un jeton d'envoi de notifications par appareil Android (Firebase Cloud Messaging), avec la langue de l'application et le réglage « Notifications de partage » de cet appareil ;</li>
     <li>la version de l'application installée et le fait que les notifications soient autorisées ou non sur l'appareil ;</li>
-    <li>si vous nous écrivez depuis l'application : votre message, votre adresse e-mail, la version de l'app, le modèle de l'appareil et la version d'Android.</li>
+    <li>si vous nous écrivez depuis l'application : votre message, votre adresse e-mail, la version de l'app, le modèle de l'appareil et la version de son système (Android ou iOS).</li>
   </ul>
 
   <h2>Finalités</h2>
-  <p>Les données servent uniquement à fournir le suivi, la synchronisation entre les parents, les rappels, l'export demandé par l'utilisateur, à corriger les pannes de l'application et à répondre aux demandes de support. Elles ne sont pas vendues et ne sont pas utilisées à des fins publicitaires.</p>
+  <p>Les données servent uniquement à fournir le suivi, la synchronisation entre les membres de la famille, les rappels, l'export demandé par l'utilisateur, la gestion de l'abonnement, à corriger les pannes de l'application et à répondre aux demandes de support. Elles ne sont pas vendues et ne sont pas utilisées à des fins publicitaires.</p>
+
+  <h2>Qui voit quoi dans une famille</h2>
+  <p>Chaque compte ne voit que les familles dont il est membre, et seulement ce que son rôle permet :</p>
+
+  <ul>
+    <li><strong>parents</strong> : toutes les données de la famille ; ils voient aussi le nom d'affichage des autres membres et l'auteur de chaque saisie ;</li>
+    <li><strong>lecture seule</strong> : consulte les données de la famille sans pouvoir les modifier ;</li>
+    <li><strong>nounou</strong> : ne voit du bébé que son prénom, sa date et son heure de naissance, son sexe et ses allergies. Elle voit les saisies qu'elle a faites elle-même pendant 48 heures après leur enregistrement, puis plus du tout, et, s'ils datent de moins de 12 heures, le dernier repas et le dernier médicament notés par la famille, sans leurs notes. Elle ne voit ni l'historique, ni les documents de santé, ni les photos, ni les autres membres, et ne reçoit pas les notifications de la famille. Les parents, eux, voient ses saisies et son nom d'affichage. Une nounou peut garder des bébés de plusieurs familles : les données de chacune restent séparées.</li>
+  </ul>
 
   <h2>Hébergement et sécurité</h2>
-  <p>Les données synchronisées sont hébergées dans un projet Supabase situé dans l'Union européenne, région Paris. Les accès sont protégés par authentification et Row Level Security. Chaque famille ne peut consulter que ses propres données. Les documents sont placés dans un espace privé. Tous les échanges entre l'application et le serveur sont chiffrés (HTTPS) ; les connexions non chiffrées sont bloquées par l'application elle-même.</p>
+  <p>Les données synchronisées sont hébergées dans un projet Supabase situé dans l'Union européenne, région Paris. Les accès sont protégés par authentification et par des règles d'accès appliquées par le serveur (Row Level Security), qui mettent en œuvre les rôles ci-dessus. Les documents sont placés dans un espace privé. Tous les échanges entre l'application et le serveur sont chiffrés (HTTPS) ; l'application Android bloque elle-même les connexions non chiffrées.</p>
+
+  <p>La version web est servie depuis babyboard.org par Cloudflare Pages. Elle garde dans le stockage de votre navigateur la session de connexion, vos réglages et une copie des données de la famille pour fonctionner hors ligne ; effacer les données du site dans le navigateur les supprime de cet appareil.</p>
+
+  <h2>Paiement</h2>
+  <p>Les abonnements sont payés via Google Play. Nous ne recevons jamais vos coordonnées bancaires : nous recevons seulement de Google l'état de l'abonnement.</p>
+
+  <h2>Administration</h2>
+  <p>Le responsable de l'application dispose d'écrans d'administration pour le support et le suivi du service : adresse e-mail, nom d'affichage, date d'inscription et de dernière activité, version de l'application, nombre d'événements, nom de la famille, état de l'abonnement, invitations et messages de support. Ces écrans n'affichent pas le contenu du suivi (événements, notes, photos, documents de santé).</p>
 
   <h2>Conservation, export et suppression</h2>
-  <p>Les données restent conservées tant que le compte et l'espace familial existent. Depuis <strong>Plus &gt; Réglages &gt; Compte et données</strong>, chaque utilisateur peut à tout moment exporter ses données ou supprimer définitivement son compte, sa famille et l'ensemble des données associées. La procédure détaillée est décrite sur la page <a href="account-deletion.html">Supprimer son compte</a>. Une demande peut aussi être adressée directement au responsable de l'application (voir Contact ci-dessous).</p>
+  <p>Les données restent conservées tant que le compte et l'espace familial existent. Depuis <strong>Plus &gt; Paramètres &gt; Compte et données</strong>, chaque utilisateur peut à tout moment exporter ses données ou supprimer définitivement son compte, sa famille et l'ensemble des données associées. La procédure détaillée est décrite sur la page Supprimer son compte (<a href="account-deletion.html">voir la procédure</a>). Une demande peut aussi être adressée directement au responsable de l'application (voir Contact ci-dessous).</p>
 
   <h2>Gestion de la famille</h2>
-  <p>Le responsable de la famille (le parent qui l'a créée) peut retirer un autre parent depuis <strong>Plus &gt; Parents et partage</strong>. Le parent retiré perd immédiatement l'accès aux données de la famille ; ce qu'il avait déjà enregistré (événements, photos, souvenirs…) reste conservé pour le reste de la famille, comme n'importe quelle contribution passée.</p>
+  <p>Le responsable de la famille (le parent qui l'a créée) peut retirer un autre membre — parent, lecture seule ou nounou — depuis <strong>Plus &gt; Parents et partage</strong>. Une nounou peut aussi quitter elle-même une famille (« Quitter cette famille »). Le membre retiré perd immédiatement l'accès aux données de la famille ; ce qu'il avait déjà enregistré (événements, photos, souvenirs…) reste conservé pour le reste de la famille, comme n'importe quelle contribution passée.</p>
 
   <h2>Enfants</h2>
-  <p>L'application est destinée aux parents ou représentants légaux. Elle n'est pas destinée à être utilisée directement par un enfant.</p>
+  <p>L'application est destinée aux parents ou représentants légaux, et aux personnes qu'ils invitent. Elle n'est pas destinée à être utilisée directement par un enfant.</p>
 
   <div class="card">
     <h2 style="margin-top:0">Avertissement médical</h2>
